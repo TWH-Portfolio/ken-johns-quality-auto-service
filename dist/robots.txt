@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ken-johns-quality-auto-service-demo.thewateringhole-team.workers.dev/sitemap.xml

@@ -1,0 +1,30 @@
+# Ken & Johns Quality Auto Service
+
+> Full-service auto repair on Bond St in Boise, Idaho. Brakes, diagnostics, oil changes, A/C, steering, suspension, and scheduled maintenance. All makes, all models. Written estimates before work starts.
+
+## About
+
+Ken & Johns Quality Auto Service is an independent auto repair shop located at 5417 Bond St, Boise, ID 83706. The shop handles brakes, engine diagnostics, oil changes, A/C service, steering and suspension, and scheduled maintenance on all makes and models. 4.8-star Google rating from 85 reviews. Open six days a week including Saturdays.
+
+## Services
+
+- Brake Service (pads, rotors, calipers, fluid)
+- Engine Diagnostics (OBD-II scan + hands-on testing)
+- Oil and Filter Change (conventional, synthetic blend, full synthetic)
+- A/C Service (leak detection, component repair, recharge)
+- Steering and Suspension (shocks, struts, tie rods, ball joints)
+- Scheduled Maintenance (timing belts, water pumps, fluid flushes, tune-ups)
+
+## Pages
+
+- Home: /
+- About: /about
+- Services: /services
+- Gallery: /gallery
+- Contact: /contact
+
+## Contact
+
+- Phone: (208) 375-0431
+- Address: 5417 Bond St, Boise, ID 83706
+- Hours: Mon-Fri 8:00 AM to 5:30 PM, Sat 8:00 AM to 2:00 PM, Sun Closed

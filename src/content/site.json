@@ -1,0 +1,160 @@
+{
+  "business": {
+    "name": "Ken & Johns Quality Auto Service",
+    "shortName": "Ken & Johns",
+    "tagline": "Full-service auto repair on Bond St.",
+    "phone": "(208) 375-0431",
+    "phoneHref": "tel:+12083750431",
+    "address": {
+      "street": "5417 Bond St",
+      "city": "Boise",
+      "state": "ID",
+      "zip": "83706",
+      "full": "5417 Bond St, Boise, ID 83706",
+      "area": "South Boise"
+    },
+    "hours": {
+      "weekday": "Mon to Fri: 8:00 AM to 5:30 PM",
+      "saturday": "Sat: 8:00 AM to 2:00 PM",
+      "sunday": "Sun: Closed"
+    },
+    "rating": "4.8",
+    "reviewCount": "85"
+  },
+  "stats": [
+    { "value": "4.8", "unit": "\u2605", "label": "Google Rating" },
+    { "value": "85", "unit": "", "label": "Reviews" },
+    { "value": "All", "unit": "", "label": "Makes & Models" },
+    { "value": "6", "unit": "Days", "label": "Open per Week" }
+  ],
+  "services": [
+    {
+      "title": "Brake Service",
+      "body": "Pads, rotors, calipers, fluid flushes. We measure what you have left, show you the numbers, and replace only what needs replacing.",
+      "more": "Squealing, grinding, or pulsing through the pedal means something is worn. We pull the wheel, measure pad thickness and rotor runout, and put the numbers in front of you. If the pads have another season in them, we say so. When they don't, you get a written estimate before anything comes apart."
+    },
+    {
+      "title": "Engine Diagnostics",
+      "body": "Check engine light, rough idle, hesitation. We scan the codes, do hands-on testing, and tell you what the car actually needs.",
+      "more": "Some codes need attention today. Some are a sensor acting up. We run the scan, do the hands-on checks the scanner cannot do, and tell you which kind yours is. No parts-cannon approach. You get a straight answer, then you decide."
+    },
+    {
+      "title": "Oil and Filter Change",
+      "body": "Conventional, synthetic blend, or full synthetic. We check your maintenance schedule and use the grade your engine calls for.",
+      "more": "Quick, clean, and done right. We drain, swap the filter, fill to spec, and check the dipstick twice. While we are underneath we eyeball the undercarriage for leaks, worn boots, and anything that looks off. Takes about 30 minutes."
+    },
+    {
+      "title": "A/C Service",
+      "body": "Blowing warm? We find the leak, fix the component, and recharge the system so you get cold air at every stoplight.",
+      "more": "Refrigerant does not get used up on its own. If the air is blowing warm, something is leaking or failing. Topping it off without finding the leak just books you a second visit. We pressure test the system, trace the fault, repair it, and recharge to manufacturer spec."
+    },
+    {
+      "title": "Steering and Suspension",
+      "body": "Clunks, wander, uneven tire wear. We find the worn shock, strut, tie rod, or ball joint and show you the part before we swap it.",
+      "more": "Potholes and Idaho winter roads loosen front-end components over time. If the truck wanders on the highway or clunks over bumps, something is worn. We put it on the lift, find the loose part, and show it to you. No mystery line items."
+    },
+    {
+      "title": "Scheduled Maintenance",
+      "body": "Timing belts, water pumps, fluid flushes, tune-ups. The work that keeps the big repairs off your bill.",
+      "more": "Engine oil, transmission fluid, coolant, and brake fluid services. Timing belt and water pump replacements before they fail instead of after. We keep the schedule simple and only recommend what the mileage and the fluid condition actually call for."
+    }
+  ],
+  "gallery": [
+    {
+      "id": "g1",
+      "image": "https://images.unsplash.com/photo-1760317890322-364a810cd4da?auto=format&fit=crop&w=1200&q=80",
+      "title": "Performance brake system",
+      "caption": "New pads, fresh rotors, proper torque. Brake work you can feel the first time you hit the pedal."
+    },
+    {
+      "id": "g2",
+      "image": "https://images.unsplash.com/photo-1760317890314-e964ffd7e6a6?auto=format&fit=crop&w=1200&q=80",
+      "title": "Rotor and caliper detail",
+      "caption": "Measuring rotor thickness and runout before recommending replacement. Numbers tell the story."
+    },
+    {
+      "id": "g3",
+      "image": "https://images.unsplash.com/photo-1783427402535-8cb7ba33f9a7?auto=format&fit=crop&w=1200&q=80",
+      "title": "Front suspension exposed",
+      "caption": "Control arms, ball joints, tie rods. Everything visible, everything inspected before the wheels go back on."
+    },
+    {
+      "id": "g4",
+      "image": "https://images.unsplash.com/photo-1769218401807-5495675a2eb1?auto=format&fit=crop&w=1200&q=80",
+      "title": "Wheel assembly inspection",
+      "caption": "Suspension and wheel bearing checks. Catching the small problem before it becomes the big one."
+    },
+    {
+      "id": "g5",
+      "image": "https://images.unsplash.com/photo-1783427401907-9a4feb7544d3?auto=format&fit=crop&w=1200&q=80",
+      "title": "Undercarriage work",
+      "caption": "Brake disc, caliper, and suspension components. Real mechanical work, not a quick look from the parking lot."
+    },
+    {
+      "id": "g6",
+      "image": "https://images.unsplash.com/photo-1696494561430-de087dd0bd69?auto=format&fit=crop&w=1200&q=80",
+      "title": "Brake close-up",
+      "caption": "Every brake job starts with a full inspection. We show you what we find before we quote the fix."
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Took my truck in for a second opinion on a transmission issue. Turned out it just needed a fluid service and a new seal. Saved me thousands compared to what the dealer quoted.",
+      "author": "Mike R.",
+      "detail": "Transmission service",
+      "date": "March 2026"
+    },
+    {
+      "quote": "Honest and fair. Told me my brakes were fine and to come back in six months. Every other shop wanted to replace them immediately.",
+      "author": "Sarah L.",
+      "detail": "Brake inspection",
+      "date": "January 2026"
+    },
+    {
+      "quote": "Called before adding anything to the bill. Showed me the worn part. Had my car back same day. This is how a shop should run.",
+      "author": "Dave K.",
+      "detail": "Steering repair",
+      "date": "November 2025"
+    },
+    {
+      "quote": "Been bringing both our cars here for years. They know the vehicles, they remember what was done last time, and they do not try to sell you work you do not need.",
+      "author": "Jennifer T.",
+      "detail": "Repeat customer",
+      "date": "August 2025"
+    },
+    {
+      "quote": "Fast, clean work. Oil change plus they caught a leaking valve cover gasket early. Appreciate the heads-up before it became a bigger problem.",
+      "author": "Chris B.",
+      "detail": "Oil change and inspection",
+      "date": "May 2025"
+    },
+    {
+      "quote": "A/C went out in July. They found the leak, replaced the compressor, and had it blowing cold by end of day. Fair price, no games.",
+      "author": "Lisa M.",
+      "detail": "A/C repair",
+      "date": "July 2025"
+    }
+  ],
+  "process": [
+    {
+      "step": "01",
+      "title": "Drop Off",
+      "body": "Bring it by or call ahead. Tell us what it is doing. We write it down."
+    },
+    {
+      "step": "02",
+      "title": "Inspect",
+      "body": "We look at the car, not just the computer. Hands-on diagnostics, real measurements."
+    },
+    {
+      "step": "03",
+      "title": "Call You",
+      "body": "Written estimate before anything starts. No surprises. No add-ons without your approval."
+    },
+    {
+      "step": "04",
+      "title": "Fix and Recheck",
+      "body": "Repair, test drive, final check. You pick it up ready to go."
+    }
+  ]
+}
